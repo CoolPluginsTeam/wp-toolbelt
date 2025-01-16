@@ -74,7 +74,7 @@ function toolbelt_csp_headers() {
 		} elseif ( true === $setting ) {
 
 			// Boolean values don't have any properties.
-			$csp_string .= "${rule}";
+			$csp_string .= "{$rule}";
 
 		} else {
 

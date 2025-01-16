@@ -2,9 +2,9 @@
 Contributors: BinaryMoon
 Tags: privacy, accessibility, related posts, social sharing, social menu, social-sharing, spam blocking, cookie banner, widget display, markdown, blocks
 Requires at least: 5.0
-Tested up to: 5.8
+Tested up to: 6.5.0
 Stable tag: trunk
-Requires PHP: 5.4
+Requires PHP: 7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Donate link: https://paypal.me/binarymoon
@@ -48,6 +48,7 @@ Toolbelt has a lot of features. The complete list is below.
 * [Cookie Banner](https://github.com/BinaryMoon/wp-toolbelt/wiki/Cookie-Banner)
 * [CSP Header](https://github.com/BinaryMoon/wp-toolbelt/wiki/CSP-Header)
 * [Disable Comment Urls](https://github.com/BinaryMoon/wp-toolbelt/wiki/Disable-Comment-Urls) - Removes comments urls from your site.
+* [Disable REST API](https://github.com/BinaryMoon/wp-toolbelt/wiki/Disable-REST-API) - Disable the REST API from public usage.
 * [Fast 404](https://github.com/BinaryMoon/wp-toolbelt/wiki/Fast-404) - Stops WordPress from loading the full 404 page for images and other content. Reduces server usage.
 * [Footnotes](https://github.com/BinaryMoon/wp-toolbelt/wiki/Footnotes)
 * [Get Image](https://github.com/BinaryMoon/wp-toolbelt/wiki/Get-Image) - Find a featured image for posts that do not have one assigned.
@@ -145,9 +146,29 @@ I don't know. I'm open to suggestions (ping me on [Twitter](https://twitter.com/
 == Installation ==
 
 1. Install and Activate the plugin through the plugins page.
-2. Done. Everything else is setup automatically.
+2. Go to the Toolbelt Admin page and activate the modules you wish to use.
+3. Done. Everything else is setup automatically.
+
+For more information check the individual [module documentation](https://github.com/BinaryMoon/wp-toolbelt/wiki).
 
 == Changelog ==
+
+= 3.6.0 - 19th April 2023 =
+* New module to disable access to the REST API from outside users.
+
+= 3.5.2 - 4th March 2023 =
+* Fix PHP 8.2.0 error.
+
+= 3.5.1 - 19th April 2022 =
+* Improve cookie consent button style.
+
+= 3.5.0 - 16th April 2022 =
+* Tidy HTML formatting.
+* Add aria-hidden to thumbnail images that have links duplicated by headings. Simplifies things for screen-reader users.
+* Improve sanitization checks in contact form.
+
+= 3.4.0 - 27th January 2022 =
+* Add module to Enable the Customizer in all themes. Great for using the Additional CSS module in block themes.
 
 = 3.3.1 - 18th June 2021 =
 * Update deprecated `block_categories` filter with `block_categories_all`
