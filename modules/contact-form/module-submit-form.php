@@ -380,7 +380,7 @@ function toolbelt_contact_sanitize( $data ) {
 			 * checkboxes and display whether they were selected or not.
 			 */
 			$html = array();
-			if ( !is_array( $value ) ) {
+			if ( ! is_array( $value ) ) {
 				$value = array( $value );
 			}
 			foreach ( $data['options'] as $option ) {

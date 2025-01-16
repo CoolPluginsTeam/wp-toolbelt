@@ -8,7 +8,7 @@
 	right: 0;
 	justify-content: center;
 
-	padding: calc( var( --toolbelt-spacing ) / 2 );
+	padding: calc(var(--toolbelt-spacing) / 2);
 	z-index: 999;
 
 	font-size: 1rem;
@@ -16,17 +16,19 @@
 	button,
 	strong {
 
-		padding: calc( var( --toolbelt-spacing ) / 2 ) var( --toolbelt-spacing );
+		padding: calc(var(--toolbelt-spacing) / 2) var(--toolbelt-spacing);
 		line-height: 1rem;
 		font-size: inherit;
 		margin: 0;
+		border: none;
+		outline: none;
 
 	}
 
 	strong {
 
-		background: var( --toolbelt-color-light );
-		color: var( --toolbelt-color-dark );
+		background: var(--toolbelt-color-light);
+		color: var(--toolbelt-color-dark);
 
 	}
 
@@ -38,8 +40,8 @@
 
 	button {
 
-		background: var( --toolbelt-color-dark );
-		color: var( --toolbelt-color-light );
+		background: var(--toolbelt-color-dark);
+		color: var(--toolbelt-color-light);
 
 		&:hover {
 
